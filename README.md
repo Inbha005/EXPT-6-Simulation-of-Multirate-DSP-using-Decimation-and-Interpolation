@@ -14,9 +14,11 @@ PC installed with SCILAB.
 
 
 # OUTPUT: 
+UPSAMPLED:
+<img width="767" height="725" alt="WhatsApp Image 2026-12-09 at 12 56 25 PM" src="https://github.com/user-attachments/assets/41d8c538-4879-4ed3-847b-62542fc0cf0c" />
 
-<img width="752" height="712" alt="Screenshot 2026-12-05 183217" src="https://github.com/user-attachments/assets/6ab3cad8-2f4c-4f2f-a613-17fde5971c51" />
-
+DOWNSAMPLED:
+<img width="762" height="726" alt="WhatsApp Image 2026-12-09 at 12 56 25 PM (1)" src="https://github.com/user-attachments/assets/47d3c0d8-64d2-4cee-abd4-13959af47e70" />
 
 # RESULT: 
 Thus the Multirate-DSP-using-Decimation-and-Interpolation using python was performed and verified.
